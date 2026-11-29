@@ -1,0 +1,6 @@
+{
+  "name": "Doki Doki Literature Club!",
+  "description": "High-performance web engine port of DokiDoki-RenPy preserving original visual novel design, scripts, audio, and assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
